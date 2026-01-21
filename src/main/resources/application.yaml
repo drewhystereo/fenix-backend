@@ -1,0 +1,12 @@
+spring:
+  application:
+    name: order-fulfillment-platform
+
+  datasource:
+    url: jdbc:mysql://localhost:3306/fenix
+    username: fenix_user
+    password: fenix_pass
+
+  jpa:
+    hibernate:
+      ddl-auto: create
